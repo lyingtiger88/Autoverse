@@ -1,6 +1,6 @@
 # AUTOVERSE — Project Status
 
-**Last updated:** 2026-12-09  
+**Last updated:** 2026-12-11  
 **Project stage:** Pre-production / concept consolidation  
 **Repository:** `lyingtiger88/Autoverse`  
 **Studio:** KALIIA
@@ -14,7 +14,7 @@ At the time of this document:
 - The project name AUTOVERSE has been selected conceptually.
 - KALIIA is the studio identity.
 - Unreal Engine 5 is the provisional engine direction.
-- No playable build, production code, server backend, or validated vehicle simulation is claimed.
+- No playable build, production code, server backend, or validated vehicle simulation is claimed.\n- Mobile is a planned first-class client, not a separate game; shared core rules and persistent world are intended, with platform-specific presentation and controls.\n- Mobile-to-PC/console cross-play is optional per event/session and gated by minimum experience, competitive rank, and a skill assessment; exact thresholds remain OPEN.
 - No milestone should be marked complete without implementation evidence.
 
 ## 2. Confirmed product direction
@@ -66,7 +66,7 @@ These ideas are present in the design direction but still require detailed valid
 9. Legal and platform feasibility of real-money items, transferability, wagering, insurance, and permanent destruction.
 10. Team/business ownership and shareholding rules.
 11. Monetization model and supported payment regions.
-12. Accessibility, localization, and control-device priorities.
+12. Exact minimum mobile device tiers and device certification matrix.\n13. Exact cross-play experience/rank thresholds, qualification test, and matchmaking calibration.\n14. Accessibility, localization, and control-device priorities.
 
 ## 5. Immediate priorities
 
@@ -91,3 +91,4 @@ These ideas are present in the design direction but still require detailed valid
 ## 7. Status update rule
 
 Update this file whenever a major decision changes, a milestone is verified, a blocker appears, or the next priorities change. Include evidence for every item marked IMPLEMENTED or VERIFIED.
+\n\n## 8. Mobile and cross-play direction\n\n**CONFIRMED:** Mobile is part of the product plan from early architecture, with a shared world/economy and access to the core career ecosystem. Mobile is not required to render the same fidelity or use the same interface as PC/console.\n\n**CONFIRMED:** Cross-play is opt-in for each eligible competition/session. Mobile players must meet minimum experience and competitive-rank requirements before entering PC/console cross-play.\n\n**PROPOSED safeguards:** a practical skill assessment, separate mobile-only and cross-play rating records, input/device telemetry for balance analysis, and matchmaking by demonstrated skill rather than platform alone. Rank is an eligibility gate, not proof that touch controls are equally competitive.\n\n**OPEN:** exact rank/experience thresholds, assessment design, control-device policy, supported mobile hardware, target frame rates, and whether specific high-precision event classes should restrict input types.\n\n## 9. Next priorities\n\n- [ ] Define initial platform and minimum hardware targets for PC, console, Android, and iOS.\n- [ ] Build a vehicle prototype with platform-independent vehicle rules and swappable input/presentation layers.\n- [ ] Define cross-play eligibility data and test cases before matchmaking implementation.\n- [ ] Profile a representative mobile scene on physical low-, mid-, and high-tier devices.\n
