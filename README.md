@@ -14,7 +14,8 @@ Read these documents in order:
 
 1. [Project status](docs/PROJECT_STATUS.md) — what is decided, proposed, unresolved, and not yet implemented.
 2. [Game design document](docs/GAME_DESIGN.md) — the complete product vision and gameplay systems.
-3. [Mobile platform strategy](docs/MOBILE_PLATFORM_STRATEGY.md) — mobile scope, performance tiers, and cross-play eligibility.\n4. [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md) — proposed technical boundaries and constraints.
+3. [Mobile platform strategy](docs/MOBILE_PLATFORM_STRATEGY.md) — mobile scope, performance tiers, and cross-play eligibility.
+4. [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md) — proposed technical boundaries and constraints.
 5. [Roadmap](docs/ROADMAP.md) — staged development plan and exit criteria.
 6. [Decision log](docs/DECISIONS.md) — durable decisions and their status.
 7. [AI agent handoff](AGENTS.md) — how to work safely and maintain project continuity.
