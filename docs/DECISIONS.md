@@ -96,3 +96,29 @@ Status meanings:
 **Status:** OPEN  
 **Decision:** Target platform(s), minimum hardware, world population, and concurrency targets are undecided.  
 **Consequences:** Do not promise seamless MMO scale or commit to a content/streaming architecture before these requirements are defined.
+
+
+## ADR-0013 — Mobile as a first-class client
+
+**Status:** ACCEPTED  
+**Decision:** AUTOVERSE will plan for Android/iOS as first-class clients to the same persistent world and core ecosystem. Mobile shares core gameplay rules, identity, progression, vehicle ownership, and economy semantics with PC/console, while using platform-appropriate rendering, input, UI, and quality profiles.  
+**Context:** Mobile support must not be postponed until the architecture and content pipeline make it prohibitively expensive.  
+**Consequences:**
+- account, persistence, economy, and gameplay rules must not be forked unnecessarily by platform;
+- touch controls and mobile UI require dedicated design;
+- scalable rendering and real-device profiling are required from early development;
+- device minimums and exact performance targets remain OPEN;
+- feature parity means access to core activities, not identical visuals, controls, or frame rates.
+
+## ADR-0014 — Optional mobile cross-play with experience and rank gate
+
+**Status:** ACCEPTED  
+**Decision:** Mobile players may choose mobile-only competition or opt into cross-play with PC and console. Mobile cross-play participation requires minimum account experience and competitive rank.  
+**Context:** Cross-play should be earned through demonstrated progression and remain optional, rather than exposing new mobile players to established desktop/console competitors by default.  
+**Consequences:**
+- the player chooses the queue/event each time; qualification does not force cross-play;
+- eligibility thresholds are enforced server-side and cannot be trusted to the client;
+- exact experience and rank thresholds remain OPEN pending competitive testing;
+- separate mobile-only and cross-play rating records are the initial recommendation, pending calibration;
+- a skill assessment and input-method fairness analysis are proposed safeguards, not yet confirmed requirements;
+- event-specific control restrictions require evidence and explicit design review.
