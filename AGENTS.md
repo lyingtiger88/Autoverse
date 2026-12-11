@@ -37,6 +37,8 @@ The presence of an idea in the GDD does not mean it is implemented. A roadmap it
 - The underlying vehicle model should be coherent across accessible and simulation-oriented control experiences.
 - Keep complexity in the simulation where useful, but make common player interactions understandable.
 - Multiplayer and server authority must be considered from the beginning.
+- Mobile is a first-class client in the product direction; keep core rules shared while designing platform-specific input, UI, and rendering.
+- Mobile cross-play is opt-in and gated by server-validated minimum experience and competitive rank. Never trust client-submitted eligibility.
 - The persistent economy must be auditable, secure, and resistant to client manipulation.
 - AI business agents act only within owner-defined permissions and policies.
 - The world should continue progressing while a player is offline, but offline simulation must be designed with bounded, testable rules.
