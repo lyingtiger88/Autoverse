@@ -57,7 +57,7 @@ These ideas are present in the design direction but still require detailed valid
 
 ## 4. Major open decisions
 
-1. Exact minimum hardware, supported OS versions, and device certification matrix for mobile, PC, and console.
+1. Supported OS versions and device certification matrix for mobile, PC, and console; the minimum Android hardware baseline is now confirmed.
 2. Initial world scale, city layout, and player concurrency targets.
 3. Exact Unreal Engine minor version.
 4. Vehicle physics implementation: standard Chaos Vehicles, Chaos Modular Vehicles, or a custom/hybrid solution.
@@ -68,7 +68,7 @@ These ideas are present in the design direction but still require detailed valid
 9. Legal and platform feasibility of real-money items, transferability, wagering, insurance, and permanent destruction.
 10. Team/business ownership and shareholding rules.
 11. Monetization model and supported payment regions.
-12. Exact minimum mobile device tiers and device certification matrix.
+12. iOS performance-equivalent baseline, supported OS versions, and the complete mobile device certification matrix.
 13. Exact cross-play experience/rank thresholds, qualification test, and matchmaking calibration.
 14. Accessibility, localization, and control-device priorities.
 
@@ -76,7 +76,8 @@ These ideas are present in the design direction but still require detailed valid
 
 - [ ] Establish repository documentation and agent instructions.
 - [x] Confirm target platforms: mobile, PC, and console; adopt a mobile-first development baseline.
-- [ ] Define minimum hardware and supported OS/device matrix for all target platforms.
+- [x] Set the initial Android minimum target: 6 GB physical RAM and Snapdragon 778G-class performance (Adreno 642L-class GPU).
+- [ ] Define the iOS performance-equivalent target and complete supported OS/device matrix for all target platforms.
 - [ ] Create a minimal Unreal C++ vehicle test project.
 - [ ] Evaluate handling, suspension, tire behavior, damage hooks, and performance.
 - [ ] Test two or more networked clients with server-authoritative vehicle state.
@@ -106,11 +107,13 @@ Update this file whenever a major decision changes, a milestone is verified, a b
 
 **PROPOSED safeguards:** a practical skill assessment, separate mobile-only and cross-play rating records, input/device telemetry for balance analysis, and matchmaking by demonstrated skill rather than platform alone. Rank is an eligibility gate, not proof that touch controls are equally competitive.
 
-**OPEN:** exact rank/experience thresholds, assessment design, control-device policy, supported mobile hardware, target frame rates, and whether specific high-precision event classes should restrict input types.
+**CONFIRMED ANDROID MINIMUM BASELINE:** 6 GB physical RAM and Snapdragon 778G-class SoC/GPU performance (Adreno 642L reference; Dimensity 1080/7050-class devices are provisional equivalents pending testing).
+
+**OPEN:** iOS performance-equivalent device target, supported OS/device matrix, exact rank/experience thresholds, assessment design, control-device policy, target frame rates, and whether specific high-precision event classes should restrict input types.
 
 ## 9. Next priorities
 
-- [ ] Define minimum hardware and supported OS/device matrix for Android, iOS, PC, and console.
+- [x] Define the initial Android minimum hardware target; [ ] define the iOS equivalent and remaining supported OS/device matrix for Android, iOS, PC, and console.
 - [ ] Build a vehicle prototype with platform-independent vehicle rules and swappable input/presentation layers.
 - [ ] Define cross-play eligibility data and test cases before matchmaking implementation.
 - [ ] Profile a representative mobile scene on physical low-, mid-, and high-tier devices.
