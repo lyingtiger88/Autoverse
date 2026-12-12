@@ -5,6 +5,8 @@
 
 ## Guiding strategy
 
+**Platform strategy:** Target mobile (Android/iOS), PC, and console. Use mobile-first development: establish the initial gameplay and performance baseline on representative mobile hardware, then scale visual presentation for PC and console. This does not mean mobile-only release or identical quality settings.
+
 Build a narrow, reliable foundation first. AUTOVERSE's full vision is too broad to implement as one initial milestone. Each phase should reduce a major technical or product risk and produce something testable.
 
 ## Phase 0 — Project foundation and pre-production
@@ -44,7 +46,7 @@ Exit criteria:
 - physics limitations and required custom work are documented;
 - performance baseline is recorded.
 
-## Phase 1 exit extension — Mobile feasibility spike\n\nRun alongside the early vehicle prototype rather than postponing mobile until late production.\n\nWork:\n- create touch input and mobile UI experiments using the shared vehicle rules;\n- profile a representative vehicle scene on physical Android/iOS devices available to the team;\n- establish provisional entry/mid/high device profiles and sustained thermal/memory budgets;\n- test mobile network behavior against the same authoritative session;\n- document unsupported rendering features and required content compromises.\n\nExit criteria:\n- a repeatable mobile performance report exists for named test devices;\n- core vehicle rules compile/run through the mobile client path;\n- major architecture risks and minimum hardware assumptions are documented.\n\n## Phase 2 — Multiplayer vehicle vertical slice
+## Phase 1 exit extension — Mobile feasibility spike\n\nRun alongside the early vehicle prototype and treat representative mobile hardware as the initial performance baseline. PC and console scalability must be designed into the same prototype.\n\nWork:\n- create touch input and mobile UI experiments using the shared vehicle rules;\n- profile a representative vehicle scene on defined entry/mid/high physical Android/iOS devices available to the team;\n- define PC minimum/recommended profiles and a provisional console scalability target;\n- ensure the same gameplay rules and server contract run across platform clients;\n- establish provisional entry/mid/high device profiles and sustained thermal/memory budgets;\n- test mobile network behavior against the same authoritative session;\n- document unsupported rendering features and required content compromises.\n\nExit criteria:\n- a repeatable mobile performance report exists for named baseline test devices;\n- a PC scalability profile is demonstrated without forking authoritative gameplay rules;\n- console target generation and access constraints are documented, even if console build validation is deferred;\n- core vehicle rules compile/run through the mobile client path;\n- major architecture risks and minimum hardware assumptions are documented.\n\n## Phase 2 — Multiplayer vehicle vertical slice
 
 **Goal:** Prove that multiple players can share a fair driving session.
 
