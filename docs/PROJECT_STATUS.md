@@ -68,7 +68,7 @@ These ideas are present in the design direction but still require detailed valid
 9. Legal and platform feasibility of real-money items, transferability, wagering, insurance, and permanent destruction.
 10. Team/business ownership and shareholding rules.
 11. Monetization model and supported payment regions.
-12. iOS performance-equivalent baseline, supported OS versions, and the complete mobile device certification matrix.
+12. Minimum iOS version and the complete mobile device certification matrix; the initial iOS hardware baseline is now set to standard iPhone 13.
 13. Exact cross-play experience/rank thresholds, qualification test, and matchmaking calibration.
 14. Accessibility, localization, and control-device priorities.
 
@@ -77,7 +77,8 @@ These ideas are present in the design direction but still require detailed valid
 - [ ] Establish repository documentation and agent instructions.
 - [x] Confirm target platforms: mobile, PC, and console; adopt a mobile-first development baseline.
 - [x] Set the initial Android minimum target: 6 GB physical RAM and Snapdragon 778G-class performance (Adreno 642L-class GPU).
-- [ ] Define the iOS performance-equivalent target and complete supported OS/device matrix for all target platforms.
+- [x] Set the initial iOS minimum hardware target: standard iPhone 13 (A15 Bionic).
+- [ ] Define the minimum iOS version and complete supported OS/device matrix for all target platforms.
 - [ ] Create a minimal Unreal C++ vehicle test project.
 - [ ] Evaluate handling, suspension, tire behavior, damage hooks, and performance.
 - [ ] Test two or more networked clients with server-authoritative vehicle state.
@@ -109,11 +110,13 @@ Update this file whenever a major decision changes, a milestone is verified, a b
 
 **CONFIRMED ANDROID MINIMUM BASELINE:** 6 GB physical RAM and Snapdragon 778G-class SoC/GPU performance (Adreno 642L reference; Dimensity 1080/7050-class devices are provisional equivalents pending testing).
 
-**OPEN:** iOS performance-equivalent device target, supported OS/device matrix, exact rank/experience thresholds, assessment design, control-device policy, target frame rates, and whether specific high-precision event classes should restrict input types.
+**CONFIRMED iOS MINIMUM BASELINE:** Standard iPhone 13 (A15 Bionic). This is a development/optimization target, not a frame-rate or compatibility guarantee.
+
+**OPEN:** Minimum iOS version, supported OS/device matrix, exact rank/experience thresholds, assessment design, control-device policy, target frame rates, and whether specific high-precision event classes should restrict input types.
 
 ## 9. Next priorities
 
-- [x] Define the initial Android minimum hardware target; [ ] define the iOS equivalent and remaining supported OS/device matrix for Android, iOS, PC, and console.
+- [x] Define the initial Android minimum hardware target and the standard iPhone 13 iOS minimum; [ ] define remaining supported OS/device matrices for Android, iOS, PC, and console.
 - [ ] Build a vehicle prototype with platform-independent vehicle rules and swappable input/presentation layers.
 - [ ] Define cross-play eligibility data and test cases before matchmaking implementation.
 - [ ] Profile a representative mobile scene on physical low-, mid-, and high-tier devices.
