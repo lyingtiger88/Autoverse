@@ -137,3 +137,17 @@ Status meanings:
 - define console generation(s), development access, and certification constraints before console implementation commitments;
 - exact minimum/recommended hardware and supported OS versions remain OPEN;
 - mobile-first does not require limiting PC/console visual quality or feature scope to mobile levels.
+
+
+## ADR-0016 — Minimum Android hardware baseline
+
+**Status:** ACCEPTED  
+**Decision:** The initial minimum Android target for AUTOVERSE is **6 GB of physical RAM** and a **Qualcomm Snapdragon 778G-class system-on-chip**, using **Adreno 642L-class GPU** performance as the reference. MediaTek Dimensity 1080/7050-class devices are provisional equivalents, subject to physical-device validation.  
+**Context:** A concrete mobile baseline is required to guide early optimization, scene complexity, memory budgets, and the vehicle/world prototype. RAM capacity alone is insufficient, so CPU and GPU performance are included in the baseline.  
+**Consequences:**
+- use this baseline for initial Android profiling and resource-budget decisions;
+- do not count virtual RAM or memory expansion toward the 6 GB physical RAM requirement;
+- do not promise a fixed frame rate or graphics preset solely from these specifications;
+- validate candidate equivalent chipsets on real devices under sustained thermal load;
+- define an iOS performance-equivalent device target separately through physical-device testing;
+- supported OS versions and the full certified-device matrix remain OPEN.
