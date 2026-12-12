@@ -23,7 +23,7 @@ Read these documents in order:
 
 ## Initial Android hardware baseline
 
-The confirmed initial minimum Android target is **6 GB physical RAM** and **Snapdragon 778G-class CPU/GPU performance** (Adreno 642L reference). Dimensity 1080/7050-class devices are provisional equivalents pending physical-device validation. This is a development baseline, not a fixed-FPS guarantee. The iOS equivalent and complete supported-device matrix remain open.
+The confirmed initial minimum Android target is **6 GB physical RAM** and **Snapdragon 778G-class CPU/GPU performance** (Adreno 642L reference). Dimensity 1080/7050-class devices are provisional equivalents pending physical-device validation. This is a development baseline, not a fixed-FPS guarantee. The initial iOS minimum target is the standard iPhone 13 (A15 Bionic), not the Pro model. The minimum iOS version and complete supported-device matrix remain open; this is a development baseline, not a fixed-FPS guarantee.
 
 ## Product identity
 
