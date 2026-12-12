@@ -9,6 +9,7 @@ Before proposing or changing implementation, read:
 - `README.md`
 - `docs/PROJECT_STATUS.md`
 - `docs/GAME_DESIGN.md`
+- `docs/MOBILE_PLATFORM_STRATEGY.md`
 - `docs/TECHNICAL_ARCHITECTURE.md`
 - `docs/ROADMAP.md`
 - `docs/DECISIONS.md`
@@ -37,7 +38,8 @@ The presence of an idea in the GDD does not mean it is implemented. A roadmap it
 - The underlying vehicle model should be coherent across accessible and simulation-oriented control experiences.
 - Keep complexity in the simulation where useful, but make common player interactions understandable.
 - Multiplayer and server authority must be considered from the beginning.
-- Mobile is a first-class client in the product direction; keep core rules shared while designing platform-specific input, UI, and rendering.
+- Target platforms are Android/iOS, PC, and console. Development is mobile-first: use a defined mobile hardware baseline for initial optimization, then scale presentation upward for PC and console.
+- Keep authoritative simulation, vehicle rules, economy, progression, and competitive outcomes platform-independent; do not mistake mobile-first for mobile-only or a lowest-common-denominator PC/console product.
 - Mobile cross-play is opt-in and gated by server-validated minimum experience and competitive rank. Never trust client-submitted eligibility.
 - The persistent economy must be auditable, secure, and resistant to client manipulation.
 - AI business agents act only within owner-defined permissions and policies.
