@@ -5,6 +5,7 @@
 AUTOVERSE is an ambitious multiplayer automotive simulation and social-economy game. Driving and racing are the entry points, not the limits of the experience. Players may become drivers, mechanics, tuners, shop owners, traders, team managers, event promoters, broadcasters, investors, and more.
 
 > **Project stage:** Pre-production / concept and architecture definition.  
+> **Platform strategy:** Mobile-first development baseline; ship targets are mobile, PC, and console.  
 > **Engine direction:** Unreal Engine 5 (provisional selection; prototype validation required).  
 > **Implementation status:** No gameplay implementation is claimed by this documentation.
 
@@ -41,4 +42,4 @@ English is the canonical language of the repository so that international collab
 
 ## Current next step
 
-Complete pre-production decisions, then build a small vehicle-and-driving prototype in Unreal Engine 5. Validate handling, damage representation, multiplayer authority, performance, and development cost before committing to a large content pipeline.
+Complete pre-production decisions, then build a mobile-baseline vehicle-and-driving prototype in Unreal Engine 5. Validate shared simulation behavior, mobile performance, scalable PC/console presentation, damage representation, multiplayer authority, and development cost before committing to a large content pipeline.
