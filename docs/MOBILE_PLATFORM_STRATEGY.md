@@ -20,13 +20,17 @@ Mobile participation should extend beyond driving where practical. Garage manage
 
 ## 3. Mobile baseline and scalable platform tiers
 
+**CONFIRMED MINIMUM ANDROID BASELINE:** 6 GB of physical RAM and a Qualcomm Snapdragon 778G-class SoC, using Adreno 642L-class graphics as the reference GPU. MediaTek Dimensity 1080/7050-class devices are provisional performance equivalents, subject to physical-device profiling. This is the minimum target for the initial mobile optimization baseline, not a guarantee of a particular frame rate or graphics preset.
+
+For iOS, define a tested device-generation/performance equivalent separately; Android SoC names do not map directly to Apple hardware. RAM figures must refer to physical device memory, not virtual RAM or memory expansion features.
+
 | Tier | Intended profile | Planning target |
 |---|---|---|
 | Entry | Reduced effects, traffic, view distance, scalable resolution | Around 30 FPS where hardware permits |
 | Mid | Balanced scene complexity and effects | 30–60 FPS depending on device and scene |
 | High | Higher visual quality and effects | Up to 60 FPS where sustained performance permits |
 
-The mobile profile is the initial optimization baseline. PC and console should use scalable higher-fidelity profiles rather than being forced to run at mobile visual quality. These are planning targets, not device guarantees or final minimum specifications. Define the supported-device matrix through physical-device tests, sustained thermal profiling, memory measurement, and representative gameplay scenes.
+The mobile profile is the initial optimization baseline. The Android minimum reference is now set to 6 GB physical RAM and Snapdragon 778G-class performance. PC and console should use scalable higher-fidelity profiles rather than being forced to run at mobile visual quality. The hardware baseline is a development target, not a device guarantee or a promise of a fixed frame rate. Define the supported-device matrix through physical-device tests, sustained thermal profiling, memory measurement, and representative gameplay scenes.
 
 ## 4. Shared simulation and platform-specific controls
 
@@ -80,7 +84,8 @@ These are design concepts, not final database schemas. Collect only telemetry re
 ## 8. Open decisions
 
 - Android/iOS minimum OS versions and supported device list.
-- Final entry/mid/high hardware definitions.
+- Final entry/mid/high hardware definitions beyond the confirmed Android minimum baseline.
+- Tested iOS device-generation/performance equivalent for the Android baseline.
 - Final graphics and frame-rate targets.
 - Exact experience and rank thresholds.
 - Qualification assessment design.
@@ -89,7 +94,7 @@ These are design concepts, not final database schemas. Collect only telemetry re
 
 ## 9. Mobile-first development workflow
 
-1. Define a representative minimum mobile hardware target and a small physical-device test matrix.
+1. Use the confirmed Android minimum baseline (6 GB physical RAM, Snapdragon 778G-class CPU/GPU performance) and define the corresponding iOS device test target and physical-device matrix.
 2. Build the first driving and world-interaction prototype against mobile CPU, GPU, memory, thermal, battery, and bandwidth budgets.
 3. Keep vehicle rules, gameplay state, economy, progression, and server authority platform-independent.
 4. Add scalable PC and console presentation profiles without changing the authoritative gameplay contract.
