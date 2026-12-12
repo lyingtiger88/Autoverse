@@ -122,3 +122,18 @@ Status meanings:
 - separate mobile-only and cross-play rating records are the initial recommendation, pending calibration;
 - a skill assessment and input-method fairness analysis are proposed safeguards, not yet confirmed requirements;
 - event-specific control restrictions require evidence and explicit design review.
+
+
+## ADR-0015 — Target platforms and mobile-first development baseline
+
+**Status:** ACCEPTED  
+**Decision:** AUTOVERSE targets mobile (Android/iOS), PC, and console. Development and initial optimization use a defined mobile hardware baseline. PC and console receive scalable higher-fidelity presentation profiles while sharing the authoritative gameplay, vehicle, progression, and economy rules.  
+**Context:** Mobile performance constraints should shape foundational architecture early, reducing the risk of discovering late that core systems, assets, UI, or networking cannot run on mobile. The project is still intended as a cross-platform product, not a mobile-only game.  
+**Consequences:**
+- define an explicit mobile baseline device and physical-device test matrix before setting final budgets;
+- keep core simulation and authoritative rules platform-independent;
+- scale graphics, effects, view distance, traffic presentation, UI, and other non-authoritative detail by platform;
+- validate PC scalability during the early prototype;
+- define console generation(s), development access, and certification constraints before console implementation commitments;
+- exact minimum/recommended hardware and supported OS versions remain OPEN;
+- mobile-first does not require limiting PC/console visual quality or feature scope to mobile levels.
