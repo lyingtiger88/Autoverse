@@ -346,4 +346,4 @@ These may be later goals after core technical risks are reduced.
 
 **CONFIRMED ANDROID BASELINE:** The initial minimum Android target is 6 GB physical RAM and Qualcomm Snapdragon 778G-class CPU performance with Adreno 642L-class GPU performance. MediaTek Dimensity 1080/7050-class devices are provisional equivalents pending real-device validation. Virtual RAM and memory expansion do not count toward the physical RAM requirement.
 
-This is a baseline for development and optimization, not a guarantee of a particular frame rate or visual preset. The iOS equivalent, supported OS versions, and final certified-device list remain OPEN and must be established through physical-device testing.
+This is a baseline for development and optimization, not a guarantee of a particular frame rate or visual preset. The initial iOS minimum target is the standard iPhone 13 (A15 Bionic), selected instead of the Pro model to broaden the intended device audience. This is a development baseline, not a fixed-FPS or compatibility guarantee. The minimum iOS version and final supported/certified-device list remain OPEN and require physical-device testing.
