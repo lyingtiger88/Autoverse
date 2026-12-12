@@ -22,7 +22,7 @@ Mobile participation should extend beyond driving where practical. Garage manage
 
 **CONFIRMED MINIMUM ANDROID BASELINE:** 6 GB of physical RAM and a Qualcomm Snapdragon 778G-class SoC, using Adreno 642L-class graphics as the reference GPU. MediaTek Dimensity 1080/7050-class devices are provisional performance equivalents, subject to physical-device profiling. This is the minimum target for the initial mobile optimization baseline, not a guarantee of a particular frame rate or graphics preset.
 
-For iOS, define a tested device-generation/performance equivalent separately; Android SoC names do not map directly to Apple hardware. RAM figures must refer to physical device memory, not virtual RAM or memory expansion features.
+**CONFIRMED MINIMUM iOS BASELINE:** Standard iPhone 13 (A15 Bionic). The standard model, not iPhone 13 Pro, is the minimum project target. This is an initial optimization baseline, not a guarantee of a particular frame rate, graphics preset, or compatibility with every iOS device. The minimum iOS version and complete supported-device matrix remain OPEN pending physical-device profiling. Android SoC names and RAM figures must not be mapped directly to Apple hardware.
 
 | Tier | Intended profile | Planning target |
 |---|---|---|
@@ -84,8 +84,8 @@ These are design concepts, not final database schemas. Collect only telemetry re
 ## 8. Open decisions
 
 - Android/iOS minimum OS versions and supported device list.
-- Final entry/mid/high hardware definitions beyond the confirmed Android minimum baseline.
-- Tested iOS device-generation/performance equivalent for the Android baseline.
+- Final entry/mid/high hardware definitions beyond the confirmed Android and iOS minimum baselines.
+- Minimum iOS version and complete tested/supported iOS device matrix.
 - Final graphics and frame-rate targets.
 - Exact experience and rank thresholds.
 - Qualification assessment design.
@@ -94,7 +94,7 @@ These are design concepts, not final database schemas. Collect only telemetry re
 
 ## 9. Mobile-first development workflow
 
-1. Use the confirmed Android minimum baseline (6 GB physical RAM, Snapdragon 778G-class CPU/GPU performance) and define the corresponding iOS device test target and physical-device matrix.
+1. Use the confirmed Android minimum baseline (6 GB physical RAM, Snapdragon 778G-class CPU/GPU performance) and the confirmed standard iPhone 13 (A15 Bionic) iOS baseline; validate both on physical devices and expand the device matrix.
 2. Build the first driving and world-interaction prototype against mobile CPU, GPU, memory, thermal, battery, and bandwidth budgets.
 3. Keep vehicle rules, gameplay state, economy, progression, and server authority platform-independent.
 4. Add scalable PC and console presentation profiles without changing the authoritative gameplay contract.
