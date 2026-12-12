@@ -288,3 +288,10 @@ Do not assume that mobile-first means every PC/console feature must be reduced t
 ### 12.2 Prototype acceptance across platforms
 
 The first technical validation should include a representative mobile target as the performance baseline and at least one PC target. Console hardware profiles must be added once the intended console generation(s), certification requirements, and development access are known. Passing on a single phone is not proof of broad mobile support; maintain a representative device matrix and repeatable profiling scenes.
+
+
+### 12.3 Confirmed Android minimum hardware baseline
+
+The initial Android optimization baseline is **6 GB physical RAM** and a **Qualcomm Snapdragon 778G-class SoC**, with **Adreno 642L-class GPU** as the reference. MediaTek Dimensity 1080/7050-class devices are provisional equivalents and must pass the same physical-device performance tests before being listed as supported. Do not treat virtual RAM or memory expansion as satisfying the 6 GB physical-memory requirement.
+
+This baseline defines the initial minimum target for profiling and content/resource budgeting; it does not guarantee a fixed frame rate, graphics preset, or thermal behavior. Establish the iOS equivalent through named physical-device testing rather than attempting a direct chipset-name mapping. The complete supported-device and OS matrix remains OPEN.
