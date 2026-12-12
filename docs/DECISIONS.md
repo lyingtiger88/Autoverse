@@ -151,3 +151,16 @@ Status meanings:
 - validate candidate equivalent chipsets on real devices under sustained thermal load;
 - define an iOS performance-equivalent device target separately through physical-device testing;
 - supported OS versions and the full certified-device matrix remain OPEN.
+
+
+## ADR-0017 — Minimum iOS hardware baseline
+
+**Status:** ACCEPTED  
+**Decision:** The initial minimum iOS target for AUTOVERSE is the **standard iPhone 13** with the **A15 Bionic** chip. The iPhone 13 Pro is not the minimum requirement.  
+**Context:** The project needs a concrete iOS target alongside the accepted Android baseline. Selecting the standard iPhone 13 broadens the intended iOS audience compared with setting the minimum at the Pro model.  
+**Consequences:**
+- use a standard iPhone 13 as the initial minimum iOS profiling and optimization target;
+- do not treat this device choice as a guarantee of a fixed frame rate, graphics preset, or compatibility with every iOS device;
+- validate sustained performance, thermal behavior, memory use, battery impact, and representative gameplay scenes on physical devices;
+- the minimum iOS version and complete supported/certified device matrix remain OPEN;
+- do not infer direct RAM or chipset equivalence between iPhone and Android devices.
