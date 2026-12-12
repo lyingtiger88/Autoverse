@@ -1,12 +1,12 @@
 # AUTOVERSE — Mobile Platform Strategy
 
-**Status:** Product direction accepted; implementation details remain subject to prototype validation.  
+**Status:** Mobile-first multi-platform strategy accepted; implementation details remain subject to prototype validation.  
 **Owner:** KALIIA  
 **Related records:** ADR-0013 and ADR-0014 in [DECISIONS.md](DECISIONS.md)
 
-## 1. Product intent
+## 1. Product intent and target platforms
 
-Android and iOS are first-class clients for AUTOVERSE's shared persistent world. Mobile is not limited to a companion application, a separate economy, or a disconnected simplified game mode.
+AUTOVERSE targets Android/iOS, PC, and console. Android and iOS are first-class clients for the shared persistent world. Development follows a mobile-first baseline: optimize the foundational game loop and resource budgets for a defined mobile target first, then scale presentation and selected capabilities for PC and console. Mobile is not limited to a companion application, a separate economy, or a disconnected simplified game mode.
 
 The intended shared foundation includes player identity and account progression; vehicle ownership, configuration, and condition; career skills; virtual economy and inventory; teams, events, businesses, social identity; and world time.
 
@@ -18,7 +18,7 @@ The mobile client needs touch-first driving controls with configurable layout an
 
 Mobile participation should extend beyond driving where practical. Garage management, repair orders, trading, business operations, team administration, event registration, spectating, and social interaction are important parts of the shared world.
 
-## 3. Provisional device quality tiers
+## 3. Mobile baseline and scalable platform tiers
 
 | Tier | Intended profile | Planning target |
 |---|---|---|
@@ -26,7 +26,7 @@ Mobile participation should extend beyond driving where practical. Garage manage
 | Mid | Balanced scene complexity and effects | 30–60 FPS depending on device and scene |
 | High | Higher visual quality and effects | Up to 60 FPS where sustained performance permits |
 
-These are planning targets, not device guarantees or final minimum specifications. Define the supported-device matrix through physical-device tests, sustained thermal profiling, memory measurement, and representative gameplay scenes.
+The mobile profile is the initial optimization baseline. PC and console should use scalable higher-fidelity profiles rather than being forced to run at mobile visual quality. These are planning targets, not device guarantees or final minimum specifications. Define the supported-device matrix through physical-device tests, sustained thermal profiling, memory measurement, and representative gameplay scenes.
 
 ## 4. Shared simulation and platform-specific controls
 
@@ -86,3 +86,21 @@ These are design concepts, not final database schemas. Collect only telemetry re
 - Qualification assessment design.
 - Rating calibration between mobile-only and cross-play.
 - Whether specific high-precision event classes require a controller or wheel.
+
+## 9. Mobile-first development workflow
+
+1. Define a representative minimum mobile hardware target and a small physical-device test matrix.
+2. Build the first driving and world-interaction prototype against mobile CPU, GPU, memory, thermal, battery, and bandwidth budgets.
+3. Keep vehicle rules, gameplay state, economy, progression, and server authority platform-independent.
+4. Add scalable PC and console presentation profiles without changing the authoritative gameplay contract.
+5. Validate network sessions and competitive behavior across platform families.
+6. Expand the device matrix before claiming broad compatibility.
+
+Mobile-first is an optimization and validation order, not a commitment to mobile-only scope or permanently limiting PC/console features. Avoid a lowest-common-denominator design: higher-end platforms may receive better visual fidelity, richer noncompetitive detail, and more capable presentation while maintaining fair shared gameplay rules.
+
+## 10. Open platform decisions
+
+- Exact mobile baseline devices, minimum SoC/GPU/RAM/storage, and supported Android/iOS versions.
+- PC minimum and recommended specifications.
+- Console generation(s) and platform-holder development/certification requirements.
+- Whether any optional world simulation or visual population systems scale by platform without affecting competitive outcomes.
