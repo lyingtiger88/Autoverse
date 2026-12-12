@@ -38,7 +38,7 @@ The presence of an idea in the GDD does not mean it is implemented. A roadmap it
 - The underlying vehicle model should be coherent across accessible and simulation-oriented control experiences.
 - Keep complexity in the simulation where useful, but make common player interactions understandable.
 - Multiplayer and server authority must be considered from the beginning.
-- Target platforms are Android/iOS, PC, and console. Development is mobile-first. The accepted initial Android minimum is 6 GB physical RAM and Snapdragon 778G-class CPU/GPU performance (Adreno 642L reference); Dimensity 1080/7050-class equivalents require physical-device validation. Define the iOS equivalent separately. Do not treat this baseline as an FPS guarantee.
+- Target platforms are Android/iOS, PC, and console. Development is mobile-first. The accepted initial Android minimum is 6 GB physical RAM and Snapdragon 778G-class CPU/GPU performance (Adreno 642L reference); Dimensity 1080/7050-class equivalents require physical-device validation. The accepted initial iOS minimum is the standard iPhone 13 (A15 Bionic), not the Pro model; the minimum iOS version and full supported-device matrix remain open. Neither platform baseline is an FPS guarantee.
 - Keep authoritative simulation, vehicle rules, economy, progression, and competitive outcomes platform-independent; do not mistake mobile-first for mobile-only or a lowest-common-denominator PC/console product.
 - Mobile cross-play is opt-in and gated by server-validated minimum experience and competitive rank. Never trust client-submitted eligibility.
 - The persistent economy must be auditable, secure, and resistant to client manipulation.
