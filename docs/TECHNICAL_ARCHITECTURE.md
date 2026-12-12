@@ -232,7 +232,52 @@ The first prototype should remain deliberately small:
 - automated or repeatable tests for vehicle behavior and network consistency.
 
 The prototype exists to answer technical questions, not to simulate the entire final game.
-\n\n## 11. Mobile-first, cross-platform strategy\n\n**CONFIRMED platform target:** Android/iOS, PC, and console. **CONFIRMED development strategy:** mobile-first. Establish foundational performance, memory, bandwidth, thermal, and content budgets against the mobile baseline, then scale visual fidelity and selected simulation density upward for PC and console. Treat all platforms as first-class clients to the same account, persistence, economy, progression, and event ecosystem. Do not fork core gameplay or economy rules by platform without a deliberate product decision. The client presentation, rendering path, input adapter, UI layout, and quality profile may differ.\n\n### 11.1 Shared rules, platform-specific presentation\n\nKeep authoritative vehicle configuration, component condition, event rules, progression, inventory, and economy semantics platform-independent. Expose platform-specific input adapters (touch, controller, keyboard/mouse, wheel) and UI layouts. Client-side assists must not alter authoritative vehicle specifications in a way that creates hidden competitive advantages. Any assist policy affecting competition must be explicit, measurable, and enforced consistently by event rules.\n\n### 11.2 Rendering and performance\n\n- Define device profiles for entry, mid, and high mobile tiers.\n- Budget CPU, GPU, memory, bandwidth, storage, thermal load, and battery drain separately.\n- Scale resolution, shadows, effects, draw distance, traffic density, texture quality, and nonessential simulation detail.\n- Profile sustained play on physical devices; short editor or emulator tests are insufficient.\n- Keep mobile UI and interaction flows purpose-built for touch and small screens.\n- Do not assume desktop rendering features or desktop asset budgets are viable on mobile.\n\nThe proposed performance targets are approximately 30 FPS for entry-tier devices, 30–60 FPS for mid-tier devices, and up to 60 FPS for high-tier devices, subject to validated hardware profiles and thermal stability. These are targets, not shipping guarantees.\n\n### 11.3 Optional cross-play and eligibility\n\nMatchmaking must support platform/input-aware queues and event eligibility policies. Mobile users may choose mobile-only competition or opt into cross-play. The server/matchmaking service must reject cross-play entry unless the account satisfies configured minimum experience and competitive-rank thresholds. A qualification assessment is recommended but remains a proposed safeguard until approved.\n\nStore eligibility values and policy versions server-side. Never trust a client-supplied rank, experience total, or qualification flag. Validate eligibility at queue entry and again when creating the race session to prevent stale or manipulated state.\n\nKeep mobile-only and cross-play rating records separate initially. Matchmaking should consider demonstrated skill, event format, latency, region, party constraints, and input method where relevant. Do not use platform as a crude substitute for skill. Analyze fairness and completion data before adjusting thresholds.\n\n### 11.4 Suggested data concepts\n\n- `PlatformProfile`: platform, device class, supported input methods, client build.\n- `CompetitiveRating`: mode/event category, rating value, uncertainty, sample count, season.\n- `CrossPlayEligibility`: experience threshold, rating threshold, qualification status, policy version, review/disciplinary state.\n- `InputSession`: active input method and permitted event capabilities.\n\nThese are conceptual schemas, not finalized database tables. Collect only device/input telemetry needed for performance and fair matchmaking, disclose its use, and apply retention limits.\n\n### 11.5 Required validation\n\nBefore mobile or cross-play is considered production-ready, test: sustained frame pacing and thermal behavior; memory and battery use; touch-control precision; reconnect and network latency; server-side eligibility enforcement; queue segregation; rating integrity; cross-platform race fairness; and anti-cheat parity.\n\n## 12. Mobile-first implementation constraints\n\nDo not wait until late production to discover mobile incompatibility. Mobile is the baseline target for optimization, not a late port. Mobile constraints must influence asset budgets, world streaming, UI architecture, networking payloads, and simulation separation from the first prototype. However, the first physics prototype may be developed on PC for iteration speed, provided it uses platform-independent gameplay rules and is profiled on mobile early enough to influence foundational decisions.\n
+
+
+## 11. Mobile-first, cross-platform strategy
+
+**CONFIRMED platform target:** Android/iOS, PC, and console. **CONFIRMED development strategy:** mobile-first. Establish foundational performance, memory, bandwidth, thermal, and content budgets against the mobile baseline, then scale visual fidelity and selected simulation density upward for PC and console. Treat all platforms as first-class clients to the same account, persistence, economy, progression, and event ecosystem. Do not fork core gameplay or economy rules by platform without a deliberate product decision. The client presentation, rendering path, input adapter, UI layout, and quality profile may differ.
+
+### 11.1 Shared rules, platform-specific presentation
+
+Keep authoritative vehicle configuration, component condition, event rules, progression, inventory, and economy semantics platform-independent. Expose platform-specific input adapters (touch, controller, keyboard/mouse, wheel) and UI layouts. Client-side assists must not alter authoritative vehicle specifications in a way that creates hidden competitive advantages. Any assist policy affecting competition must be explicit, measurable, and enforced consistently by event rules.
+
+### 11.2 Rendering and performance
+
+- Define device profiles for entry, mid, and high mobile tiers.
+- Budget CPU, GPU, memory, bandwidth, storage, thermal load, and battery drain separately.
+- Scale resolution, shadows, effects, draw distance, traffic density, texture quality, and nonessential simulation detail.
+- Profile sustained play on physical devices; short editor or emulator tests are insufficient.
+- Keep mobile UI and interaction flows purpose-built for touch and small screens.
+- Do not assume desktop rendering features or desktop asset budgets are viable on mobile.
+
+The proposed performance targets are approximately 30 FPS for entry-tier devices, 30–60 FPS for mid-tier devices, and up to 60 FPS for high-tier devices, subject to validated hardware profiles and thermal stability. These are targets, not shipping guarantees.
+
+### 11.3 Optional cross-play and eligibility
+
+Matchmaking must support platform/input-aware queues and event eligibility policies. Mobile users may choose mobile-only competition or opt into cross-play. The server/matchmaking service must reject cross-play entry unless the account satisfies configured minimum experience and competitive-rank thresholds. A qualification assessment is recommended but remains a proposed safeguard until approved.
+
+Store eligibility values and policy versions server-side. Never trust a client-supplied rank, experience total, or qualification flag. Validate eligibility at queue entry and again when creating the race session to prevent stale or manipulated state.
+
+Keep mobile-only and cross-play rating records separate initially. Matchmaking should consider demonstrated skill, event format, latency, region, party constraints, and input method where relevant. Do not use platform as a crude substitute for skill. Analyze fairness and completion data before adjusting thresholds.
+
+### 11.4 Suggested data concepts
+
+- `PlatformProfile`: platform, device class, supported input methods, client build.
+- `CompetitiveRating`: mode/event category, rating value, uncertainty, sample count, season.
+- `CrossPlayEligibility`: experience threshold, rating threshold, qualification status, policy version, review/disciplinary state.
+- `InputSession`: active input method and permitted event capabilities.
+
+These are conceptual schemas, not finalized database tables. Collect only device/input telemetry needed for performance and fair matchmaking, disclose its use, and apply retention limits.
+
+### 11.5 Required validation
+
+Before mobile or cross-play is considered production-ready, test: sustained frame pacing and thermal behavior; memory and battery use; touch-control precision; reconnect and network latency; server-side eligibility enforcement; queue segregation; rating integrity; cross-platform race fairness; and anti-cheat parity.
+
+## 12. Mobile-first implementation constraints
+
+Do not wait until late production to discover mobile incompatibility. Mobile is the baseline target for optimization, not a late port. Mobile constraints must influence asset budgets, world streaming, UI architecture, networking payloads, and simulation separation from the first prototype. However, the first physics prototype may be developed on PC for iteration speed, provided it uses platform-independent gameplay rules and is profiled on mobile early enough to influence foundational decisions.
+
 
 ### 12.1 Cross-platform scalability model
 
