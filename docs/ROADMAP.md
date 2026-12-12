@@ -46,7 +46,27 @@ Exit criteria:
 - physics limitations and required custom work are documented;
 - performance baseline is recorded.
 
-## Phase 1 exit extension — Mobile feasibility spike\n\nRun alongside the early vehicle prototype and treat representative mobile hardware as the initial performance baseline. PC and console scalability must be designed into the same prototype.\n\nWork:\n- create touch input and mobile UI experiments using the shared vehicle rules;\n- profile a representative vehicle scene on defined entry/mid/high physical Android/iOS devices available to the team;\n- define PC minimum/recommended profiles and a provisional console scalability target;\n- ensure the same gameplay rules and server contract run across platform clients;\n- establish provisional entry/mid/high device profiles and sustained thermal/memory budgets;\n- test mobile network behavior against the same authoritative session;\n- document unsupported rendering features and required content compromises.\n\nExit criteria:\n- a repeatable mobile performance report exists for named baseline test devices;\n- a PC scalability profile is demonstrated without forking authoritative gameplay rules;\n- console target generation and access constraints are documented, even if console build validation is deferred;\n- core vehicle rules compile/run through the mobile client path;\n- major architecture risks and minimum hardware assumptions are documented.\n\n## Phase 2 — Multiplayer vehicle vertical slice
+## Phase 1 exit extension — Mobile feasibility spike
+
+Run alongside the early vehicle prototype and treat representative mobile hardware as the initial performance baseline. PC and console scalability must be designed into the same prototype.
+
+Work:
+- create touch input and mobile UI experiments using the shared vehicle rules;
+- profile a representative vehicle scene on defined entry/mid/high physical Android/iOS devices available to the team;
+- define PC minimum/recommended profiles and a provisional console scalability target;
+- ensure the same gameplay rules and server contract run across platform clients;
+- establish provisional entry/mid/high device profiles and sustained thermal/memory budgets;
+- test mobile network behavior against the same authoritative session;
+- document unsupported rendering features and required content compromises.
+
+Exit criteria:
+- a repeatable mobile performance report exists for named baseline test devices;
+- a PC scalability profile is demonstrated without forking authoritative gameplay rules;
+- console target generation and access constraints are documented, even if console build validation is deferred;
+- core vehicle rules compile/run through the mobile client path;
+- major architecture risks and minimum hardware assumptions are documented.
+
+## Phase 2 — Multiplayer vehicle vertical slice
 
 **Goal:** Prove that multiple players can share a fair driving session.
 
@@ -64,7 +84,22 @@ Exit criteria:
 - no critical duplication or client-authority exploit is known in the tested scope;
 - network and performance limits are measured.
 
-## Phase 2 exit extension — Cross-play eligibility prototype\n\nWork:\n- define server-side experience and rating inputs;\n- implement configurable eligibility thresholds in a test matchmaking service;\n- support explicit mobile-only and cross-play queue selection;\n- verify ineligible clients cannot bypass the gate by editing local state;\n- compare mobile and PC/console race outcomes using controlled skill cohorts.\n\nExit criteria:\n- queue choice is explicit and optional;\n- server independently validates minimum experience and rating;\n- mobile-only and cross-play ratings are isolated or have a documented calibration model;\n- fairness limitations and event-specific input rules are documented.\n\n## Phase 3 — Vehicle condition, customization, and garage loop
+## Phase 2 exit extension — Cross-play eligibility prototype
+
+Work:
+- define server-side experience and rating inputs;
+- implement configurable eligibility thresholds in a test matchmaking service;
+- support explicit mobile-only and cross-play queue selection;
+- verify ineligible clients cannot bypass the gate by editing local state;
+- compare mobile and PC/console race outcomes using controlled skill cohorts.
+
+Exit criteria:
+- queue choice is explicit and optional;
+- server independently validates minimum experience and rating;
+- mobile-only and cross-play ratings are isolated or have a documented calibration model;
+- fairness limitations and event-specific input rules are documented.
+
+## Phase 3 — Vehicle condition, customization, and garage loop
 
 **Goal:** Prove the central automotive ownership loop.
 
@@ -215,7 +250,9 @@ These are not late add-ons:
 - server authority for valuable state;
 - profiling and repeatable tests;
 - source-control discipline;
-- accessibility and clear player feedback;\n- mobile constraints considered from the first asset, UI, simulation, and networking decisions;\n- optional cross-play with server-enforced experience/rank eligibility;
+- accessibility and clear player feedback;
+- mobile constraints considered from the first asset, UI, simulation, and networking decisions;
+- optional cross-play with server-enforced experience/rank eligibility;
 - security and privacy by design;
 - documentation updates after decisions and verified milestones.
 
