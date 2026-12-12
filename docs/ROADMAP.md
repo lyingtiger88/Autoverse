@@ -16,7 +16,7 @@ Build a narrow, reliable foundation first. AUTOVERSE's full vision is too broad 
 Work:
 - establish repository conventions and agent instructions;
 - keep GDD, architecture, roadmap, status, and decision log current;
-- confirm target platform and minimum hardware assumptions;
+- confirm target platforms and the initial Android minimum hardware baseline (6 GB physical RAM, Snapdragon 778G-class SoC/GPU); define the iOS equivalent separately;
 - select an Unreal Engine 5 minor version after compatibility review;
 - create a risk register and prototype acceptance criteria;
 - define source-control, asset naming, and build conventions.
@@ -52,7 +52,7 @@ Run alongside the early vehicle prototype and treat representative mobile hardwa
 
 Work:
 - create touch input and mobile UI experiments using the shared vehicle rules;
-- profile a representative vehicle scene on defined entry/mid/high physical Android/iOS devices available to the team;
+- profile a representative vehicle scene on the confirmed Android minimum baseline (6 GB physical RAM, Snapdragon 778G-class performance) and defined entry/mid/high physical Android/iOS devices available to the team;
 - define PC minimum/recommended profiles and a provisional console scalability target;
 - ensure the same gameplay rules and server contract run across platform clients;
 - establish provisional entry/mid/high device profiles and sustained thermal/memory budgets;
@@ -258,6 +258,6 @@ These are not late add-ons:
 
 ## Immediate next three actions
 
-1. Confirm target platform and realistic development hardware.
+1. Confirm the iOS performance-equivalent baseline and supported OS/device matrix, building on the accepted Android minimum of 6 GB physical RAM and Snapdragon 778G-class performance.
 2. Create the minimal Unreal C++ vehicle prototype and compare both Chaos vehicle paths.
 3. Define measurable vehicle and two-client network acceptance tests before implementation expands.
