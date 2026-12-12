@@ -21,6 +21,10 @@ Read these documents in order:
 6. [Decision log](docs/DECISIONS.md) — durable decisions and their status.
 7. [AI agent handoff](AGENTS.md) — how to work safely and maintain project continuity.
 
+## Initial Android hardware baseline
+
+The confirmed initial minimum Android target is **6 GB physical RAM** and **Snapdragon 778G-class CPU/GPU performance** (Adreno 642L reference). Dimensity 1080/7050-class devices are provisional equivalents pending physical-device validation. This is a development baseline, not a fixed-FPS guarantee. The iOS equivalent and complete supported-device matrix remain open.
+
 ## Product identity
 
 - **Game:** AUTOVERSE
